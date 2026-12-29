@@ -2,6 +2,10 @@ import { NextResponse, type NextRequest } from "next/server";
 import { updateSession } from "@/lib/supabase/middleware";
 import { withRequestContext, logRequest } from "@/lib/observability/edge-logger";
 import { withCorrelationId } from "@/lib/observability/edge-correlation";
+import {
+  parkedSuperAdminNotFoundResponse,
+  shouldHideParkedSuperAdminUi,
+} from "@/lib/parked-super-admin";
 import { checkRateLimit, getRateLimitHeaders } from "@/lib/security/rate-limit";
 import { LANTERN_COOKIE } from "@/lib/lantern/types";
 import { probeKind } from "@/lib/lantern/probe";
@@ -108,14 +112,42 @@ function ensureLanternVisit(request: NextRequest): string | null {
   return visitId;
 }
 
+function logAndReturn(
+  request: NextRequest,
+  startTime: number,
+  finalResponse: NextResponse,
+  extra?: Record<string, unknown>
+) {
+  const duration = Date.now() - startTime;
+  const statusCode = finalResponse.status;
+  const ipHeader = request.headers.get("x-forwarded-for") ?? request.headers.get("x-real-ip");
+  const userAgentHeader = request.headers.get("user-agent");
+  const logContext: { ip?: string; userAgent?: string } = {};
+  if (ipHeader) {
+    logContext.ip = ipHeader;
+  }
+  if (userAgentHeader) {
+    logContext.userAgent = userAgentHeader;
+  }
+  logRequest(request.method, request.url, statusCode, duration, {
+    ...logContext,
+    ...extra,
+  });
+  return finalResponse;
+}
+
 async function loggingMiddleware(request: NextRequest) {
   const startTime = Date.now();
   const lanternVisit = ensureLanternVisit(request);
 
   try {
+    const { pathname, search } = new URL(request.url);
+    if (shouldHideParkedSuperAdminUi(request.headers.get("host"), pathname)) {
+      return logAndReturn(request, startTime, parkedSuperAdminNotFoundResponse());
+    }
+
     // Process the request
     const { response, user } = await updateSession(request);
-    const { pathname } = new URL(request.url);
     const hasAuthorizationHeader = Boolean(request.headers.get("authorization"));
 
     let finalResponse = response;
@@ -160,35 +192,14 @@ async function loggingMiddleware(request: NextRequest) {
       });
     }
 
-    // Log the request
-    const duration = Date.now() - startTime;
-    const statusCode = finalResponse.status;
-
-    const ipHeader = request.headers.get('x-forwarded-for') ?? request.headers.get('x-real-ip');
-    const userAgentHeader = request.headers.get('user-agent');
-    const logContext: { ip?: string; userAgent?: string } = {};
-    if (ipHeader) {
-      logContext.ip = ipHeader;
-    }
-    if (userAgentHeader) {
-      logContext.userAgent = userAgentHeader;
-    }
-    logRequest(request.method, request.url, statusCode, duration, logContext);
-
+    const extra: Record<string, unknown> = {};
     const auth = request.headers.get("authorization") ?? "";
     if (auth.includes("opk_canary_")) {
-      logRequest(request.method, request.url, statusCode, duration, {
-        ...logContext,
-        lantern: "canary-reuse",
-      });
+      extra.lantern = "canary-reuse";
     }
-
-    const probe = probeKind(pathname, new URL(request.url).search);
+    const probe = probeKind(pathname, search);
     if (probe) {
-      logRequest(request.method, request.url, statusCode, duration, {
-        ...logContext,
-        lantern: probe,
-      });
+      extra.lantern = probe;
     }
 
     if (lanternVisit && !finalResponse.cookies.get(LANTERN_COOKIE)) {
@@ -200,7 +211,7 @@ async function loggingMiddleware(request: NextRequest) {
       });
     }
 
-    return finalResponse;
+    return logAndReturn(request, startTime, finalResponse, extra);
   } catch (error) {
     // Log errors
     const duration = Date.now() - startTime;
