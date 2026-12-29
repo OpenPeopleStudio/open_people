@@ -36,7 +36,7 @@ export const SITEMAP_ROUTES = [
 ] as const;
 
 /** Live page, noindex, not in app/sitemap.ts. */
-export const UNLISTED_LIVE_ROUTES = ["/coalition"] as const;
+export const UNLISTED_LIVE_ROUTES = ["/coalition", "/lantern", "/internal"] as const;
 
 /** next.config.ts retiredMarketing: permanent redirect to /. */
 export const RETIRED_TO_HOME = [
@@ -78,6 +78,7 @@ export const SITE_PREFIXES = [
   "lib/board",
   "lib/voice-mode",
   "lib/ask",
+  "lib/lantern",
   "lib/site.ts",
   "content/ask",
   "public",
@@ -96,9 +97,9 @@ export const REPO_MAP: readonly RepoEntry[] = [
   { path: "CLAUDE.md", role: "record", note: "Project orientation. Stays at the repo root." },
   { path: "PLAN.md", role: "record", note: "Current public-copy slice. Not a map of the repo." },
   { path: "README.md", role: "record", note: "Repo front door." },
-  { path: "VERSION", role: "record", note: "Public site version stamp. Currently 0.5.28." },
+  { path: "VERSION", role: "record", note: "Public site version stamp. Currently 0.5.29." },
   { path: "__tests__", role: "tooling", note: "Vitest and Playwright tests." },
-  { path: "app", role: "shared", note: "Public routes in app/(marketing), except retired SaaS pages. app/(platform), app/super-admin, app/notes, and most of app/api are the parked shell. Live API routes are app/api/ask and app/api/og." },
+  { path: "app", role: "shared", note: "Public routes in app/(marketing), except retired SaaS pages. app/(platform), app/super-admin, app/notes, and most of app/api are the parked shell. Live API routes are app/api/ask, app/api/og, and app/api/lantern." },
   { path: "components", role: "shared", note: "components/marketing is the public site. Other component folders are the parked shell. /privacy and /terms use DeskPage and SiteNav." },
   { path: "content", role: "site", note: "content/ask is the /ask knowledge file." },
   { path: "context", role: "parked", note: "Tenant and vault React context for the parked shell." },
@@ -108,8 +109,8 @@ export const REPO_MAP: readonly RepoEntry[] = [
   { path: "examples", role: "spec", note: "Example .opkg files." },
   { path: "infra", role: "parked", note: "Personal-data docker compose for the parked shell." },
   { path: "instrumentation.ts", role: "shared", note: "Next.js instrumentation for the whole app, including the public site." },
-  { path: "lib", role: "shared", note: "Site code is lib/desk, lib/marketing, lib/og, lib/board, lib/voice-mode, lib/ask, and lib/site.ts. Other lib folders serve the parked shell or shared middleware." },
-  { path: "middleware.ts", role: "shared", note: "Session, logging, and rate limit for the whole app. /api/ask is on the public allowlist. Parked /super-admin UI 404s except on app.openpeople.ai." },
+  { path: "lib", role: "shared", note: "Site code is lib/desk, lib/marketing, lib/og, lib/board, lib/voice-mode, lib/ask, lib/lantern, and lib/site.ts. Other lib folders serve the parked shell or shared middleware." },
+  { path: "middleware.ts", role: "shared", note: "Session, logging, and rate limit for the whole app. /api/ask and /api/lantern are on the public allowlist. Parked /super-admin UI 404s except on app.openpeople.ai." },
   { path: "next.config.ts", role: "shared", note: "Redirects for retired SaaS marketing routes, /vision, /approach, and /login." },
   { path: "notes", role: "record", note: "Filed plans and archive. Date-first names. Not the Next.js app." },
   { path: "package-lock.json", role: "tooling", note: "npm lockfile." },

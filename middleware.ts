@@ -7,6 +7,8 @@ import {
   shouldHideParkedSuperAdminUi,
 } from "@/lib/parked-super-admin";
 import { checkRateLimit, getRateLimitHeaders } from "@/lib/security/rate-limit";
+import { LANTERN_COOKIE } from "@/lib/lantern/types";
+import { probeKind } from "@/lib/lantern/probe";
 
 const PUBLIC_API_PATHS: RegExp[] = [
   /^\/api\/health$/,
@@ -25,6 +27,9 @@ const PUBLIC_API_PATHS: RegExp[] = [
   /^\/api\/bots\/escalate$/,
   /^\/api\/ask$/,
   /^\/api\/ask\/follow-up$/,
+  /^\/api\/lantern$/,
+  /^\/api\/lantern\/export$/,
+  /^\/api\/lantern\/probe$/,
 ];
 
 function isPublicApiPath(pathname: string) {
@@ -88,10 +93,30 @@ function passesCsrfCheck(request: NextRequest) {
   return false;
 }
 
+function lanternPath(pathname: string, search: string): boolean {
+  return (
+    pathname.startsWith("/lantern") ||
+    pathname.startsWith("/internal") ||
+    pathname.startsWith("/api/lantern") ||
+    Boolean(probeKind(pathname, search))
+  );
+}
+
+function ensureLanternVisit(request: NextRequest): string | null {
+  const url = new URL(request.url);
+  if (!lanternPath(url.pathname, url.search)) return null;
+  const existing = request.cookies.get(LANTERN_COOKIE)?.value?.trim();
+  if (existing) return existing;
+  const visitId = crypto.randomUUID();
+  request.cookies.set(LANTERN_COOKIE, visitId);
+  return visitId;
+}
+
 function logAndReturn(
   request: NextRequest,
   startTime: number,
-  finalResponse: NextResponse
+  finalResponse: NextResponse,
+  extra?: Record<string, unknown>
 ) {
   const duration = Date.now() - startTime;
   const statusCode = finalResponse.status;
@@ -104,15 +129,19 @@ function logAndReturn(
   if (userAgentHeader) {
     logContext.userAgent = userAgentHeader;
   }
-  logRequest(request.method, request.url, statusCode, duration, logContext);
+  logRequest(request.method, request.url, statusCode, duration, {
+    ...logContext,
+    ...extra,
+  });
   return finalResponse;
 }
 
 async function loggingMiddleware(request: NextRequest) {
   const startTime = Date.now();
+  const lanternVisit = ensureLanternVisit(request);
 
   try {
-    const { pathname } = new URL(request.url);
+    const { pathname, search } = new URL(request.url);
     if (shouldHideParkedSuperAdminUi(request.headers.get("host"), pathname)) {
       return logAndReturn(request, startTime, parkedSuperAdminNotFoundResponse());
     }
@@ -163,7 +192,26 @@ async function loggingMiddleware(request: NextRequest) {
       });
     }
 
-    return logAndReturn(request, startTime, finalResponse);
+    const extra: Record<string, unknown> = {};
+    const auth = request.headers.get("authorization") ?? "";
+    if (auth.includes("opk_canary_")) {
+      extra.lantern = "canary-reuse";
+    }
+    const probe = probeKind(pathname, search);
+    if (probe) {
+      extra.lantern = probe;
+    }
+
+    if (lanternVisit && !finalResponse.cookies.get(LANTERN_COOKIE)) {
+      finalResponse.cookies.set(LANTERN_COOKIE, lanternVisit, {
+        httpOnly: true,
+        sameSite: "lax",
+        path: "/",
+        maxAge: 60 * 60 * 24 * 7,
+      });
+    }
+
+    return logAndReturn(request, startTime, finalResponse, extra);
   } catch (error) {
     // Log errors
     const duration = Date.now() - startTime;

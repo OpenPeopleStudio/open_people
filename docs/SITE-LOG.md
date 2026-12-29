@@ -2,6 +2,10 @@
 
 Public-site notes, newest first. Not a changelog of the parked SaaS shell.
 
+## 2026-12-29 — Disguised staff-login honeypot
+
+Hidden `/internal` link on the public shell. Collectors that follow it get a fake staff sign-in. Visits are classified as scrape, probe, or malicious. Passwords are not stored; IPs are hashed. `/internal` and `/lantern` are `noindex` and off the sitemap. Public pages stay crawlable.
+
 ## 2026-12-29 — Parked /super-admin 404 on the public host
 
 `/super-admin` and its child pages were publicly served on www.openpeople.ai. Middleware now returns 404 (`X-Robots-Tag: noindex`, `Cache-Control: no-store`) for those UI paths on every host except `app.openpeople.ai`, including Vercel previews and localhost. The parked tree is unchanged. `/api/super-admin/*` still 401 without auth. Preview only; Tom merges.

@@ -2,6 +2,10 @@
 
 Run notes per `VERSION` stamp. **Trio:** VERSION + CHANGELOG.md + ACTIONS.
 
+## 0.5.29 — 2026-12-29 — Disguised staff-login honeypot
+
+Hidden `/internal` bait on the public site. Visitors who follow it hit a fake ops login; visits are classified as scrape, probe, or malicious. Passwords are not stored. `/internal` and `/lantern` stay off the sitemap and are `noindex`. Public pages stay crawlable. Parked `/super-admin` 404 from 0.5.28 is kept.
+
 ## 0.5.28 — 2026-12-29 — Parked /super-admin 404 on the public host
 
 Middleware returns 404 (`noindex`, `no-store`) for `/super-admin` on any host other than `app.openpeople.ai`. Parked tree kept. `/api/super-admin/*` still 401. Preview only; Tom merges.

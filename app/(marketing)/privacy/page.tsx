@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 export default function PrivacyPage() {
-  const lastUpdated = "October 26, 2026";
+  const lastUpdated = "December 29, 2026";
 
   return (
     <DeskPage
@@ -93,14 +93,21 @@ export default function PrivacyPage() {
             referrers, country, and device. It does not collect personal identity.
           </p>
 
-          <h2>5. Data retention</h2>
+          <h2>5. Security monitoring</h2>
+          <p>
+            We log visits that probe for unpublished files or try to sign in to restricted paths.
+            The log keeps a visit id, the path, a short note, a hashed network address, and the
+            browser or bot name. We do not store passwords submitted to those paths.
+          </p>
+
+          <h2>6. Data retention</h2>
           <p>
             We retain information for as long as needed to provide the service, meet contractual
             commitments, and comply with legal obligations. Retention periods can vary by data type
             and context.
           </p>
 
-          <h2>6. Your rights and choices</h2>
+          <h2>7. Your rights and choices</h2>
           <p>
             Depending on your location, you may have rights to access, correct, delete, or export
             your personal information, and to object to or restrict certain processing.
@@ -110,20 +117,20 @@ export default function PrivacyPage() {
             <a href="mailto:privacy@openpeople.ai">privacy@openpeople.ai</a>.
           </p>
 
-          <h2>7. International data transfers</h2>
+          <h2>8. International data transfers</h2>
           <p>
             If we transfer personal information across borders, we take steps to protect it
             consistent with this policy and applicable law.
           </p>
 
-          <h2>8. Security</h2>
+          <h2>9. Security</h2>
           <p>
             We use administrative, technical, and organizational measures designed to protect
             information. No method of transmission or storage is 100% secure, but we continuously
             improve our safeguards.
           </p>
 
-          <h2>9. Contact</h2>
+          <h2>10. Contact</h2>
           <p>
             Questions about this policy? Email{" "}
             <a href="mailto:privacy@openpeople.ai">privacy@openpeople.ai</a>.

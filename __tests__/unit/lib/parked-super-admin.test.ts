@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { NextRequest } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 import { describe, expect, it } from "vitest";
 import { middleware } from "@/middleware";
 import {
@@ -127,6 +127,8 @@ describe("parked super-admin host and path logic", () => {
         headers: { host },
       });
       const response = await middleware(request);
+      expect(response).toBeInstanceOf(NextResponse);
+      if (!(response instanceof NextResponse)) return;
       expect(response.status, `${host} ${path}`).toBe(404);
       expect(response.headers.get("X-Robots-Tag")).toBe("noindex");
       expect(response.headers.get("Cache-Control")).toBe("no-store");
