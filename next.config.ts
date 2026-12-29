@@ -12,6 +12,27 @@ const nextConfig: NextConfig = {
     "/api/ask/follow-up": ["./content/ask/**/*"],
   },
 
+  async rewrites() {
+    return [
+      { source: "/.env", destination: "/api/lantern/probe?path=/.env" },
+      { source: "/.env.local", destination: "/api/lantern/probe?path=/.env.local" },
+      { source: "/.env.production", destination: "/api/lantern/probe?path=/.env.production" },
+      { source: "/.git/:path*", destination: "/api/lantern/probe?path=/.git" },
+      { source: "/.aws/:path*", destination: "/api/lantern/probe?path=/.aws" },
+      { source: "/wp-admin", destination: "/api/lantern/probe?path=/wp-admin" },
+      { source: "/wp-admin/:path*", destination: "/api/lantern/probe?path=/wp-admin" },
+      { source: "/wp-login.php", destination: "/api/lantern/probe?path=/wp-login.php" },
+      { source: "/xmlrpc.php", destination: "/api/lantern/probe?path=/xmlrpc.php" },
+      { source: "/phpmyadmin", destination: "/api/lantern/probe?path=/phpmyadmin" },
+      { source: "/phpmyadmin/:path*", destination: "/api/lantern/probe?path=/phpmyadmin" },
+      { source: "/actuator/:path*", destination: "/api/lantern/probe?path=/actuator" },
+      { source: "/server-status", destination: "/api/lantern/probe?path=/server-status" },
+      { source: "/vendor/phpunit/:path*", destination: "/api/lantern/probe?path=/vendor/phpunit" },
+      { source: "/config.php", destination: "/api/lantern/probe?path=/config.php" },
+      { source: "/backup/:path*", destination: "/api/lantern/probe?path=/backup" },
+    ];
+  },
+
   // Handle redirects at the config level
   async redirects() {
     const retiredMarketing = [
@@ -109,6 +130,22 @@ const nextConfig: NextConfig = {
       // Partner brief: shareable URL, not for search indexes
       {
         source: "/coalition",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
+        source: "/lantern",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
+        source: "/lantern/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
+        source: "/internal",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
+        source: "/internal/:path*",
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
       },
       // Marketing domain headers

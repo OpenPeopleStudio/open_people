@@ -61,7 +61,8 @@ describe("Vercel Web Analytics", () => {
 
   it("states Vercel Web Analytics on /privacy in short cookieless terms", () => {
     const privacy = read("app/(marketing)/privacy/page.tsx");
-    expect(privacy).toMatch(/October 26, 2026/);
+    expect(privacy).toMatch(/December 29, 2026/);
+    expect(privacy).toMatch(/Security monitoring/);
     expect(privacy).toMatch(/This site uses Vercel Web Analytics/);
     expect(privacy).toMatch(/It is cookieless/);
     expect(privacy).toMatch(/aggregate page views/);

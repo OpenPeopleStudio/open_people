@@ -49,9 +49,16 @@ describe("search and agent visibility", () => {
     expect(robots).toMatch(/GPTBot/);
     expect(robots).toMatch(/PerplexityBot/);
     expect(robots).toMatch(/ClaudeBot/);
-    expect(robots).not.toMatch(/disallow/i);
+    expect(robots).toMatch(/disallow: \["\/internal", "\/lantern"\]/);
+    expect(robots).not.toMatch(/disallow: \["\/"/);
     const sitemap = source("app/sitemap.ts");
     expect(sitemap).toMatch(/path: "\/compute", priority: 0\.85/);
     expect(sitemap).toMatch(/path: "\/", priority: 1/);
+    expect(sitemap).not.toMatch(/lantern/);
+    expect(sitemap).not.toMatch(/internal/);
+    const bait = source("components/marketing/LanternBait.tsx");
+    expect(bait).toMatch(/href="\/internal"/);
+    expect(bait).toMatch(/nofollow/);
+    expect(bait).not.toMatch(/side game/);
   });
 });

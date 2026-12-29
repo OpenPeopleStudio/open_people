@@ -2279,7 +2279,8 @@ button.ladder-row[data-on="true"] .fam {
   }
 }
 
-.desk-root .ask-hp {
+.desk-root .ask-hp,
+.lantern-bait {
   position: absolute;
   width: 1px;
   height: 1px;

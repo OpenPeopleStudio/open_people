@@ -53,6 +53,8 @@ describe("repo map", () => {
       expect(existsSync(resolve(ROOT, pageFile(route)))).toBe(true);
     }
     expect(sitemap).not.toContain('path: "/coalition"');
+    expect(sitemap).not.toContain('path: "/lantern"');
+    expect(sitemap).not.toContain('path: "/internal"');
     for (const route of UNLISTED_LIVE_ROUTES) {
       expect(existsSync(resolve(ROOT, pageFile(route)))).toBe(true);
     }
