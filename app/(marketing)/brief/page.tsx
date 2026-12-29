@@ -157,6 +157,14 @@ const PAGE_SOURCES: DeskSourceId[] = [
   "gooseBayDnd",
   "vocmRebateOct",
   "aesoCap",
+  "govNlHouseVote17Dec",
+  "nlhNegotiatingReview17Dec",
+  "vocmHouseVote17Dec",
+  "cbcHouseVote17Dec",
+  "jdqPspp8Dec",
+  "vocmQcMeet9Dec",
+  "cbcInnuApology26Nov",
+  "vocmInnuApology27Nov",
 ];
 
 const KIND_LABEL: Record<string, string> = {
@@ -273,8 +281,9 @@ export default function BriefPage() {
           label="43 TWh"
           plain={
             <p>
-              Open People is making this case in public: keep firm Churchill Falls and Gull Island
-              power for loads that live in Newfoundland and Labrador. The province generates about{" "}
+              This is a public case for keeping firm Churchill Falls and Gull Island power for loads
+              that live in Newfoundland and Labrador. We want that power working at home. Open People
+              is making the case in the open. The province generates about{" "}
               <Fig id="a">
                 43 <Term k="twh">TWh</Term>
               </Fig>{" "}
@@ -434,9 +443,12 @@ export default function BriefPage() {
               the final agreements back for a vote. CBC and VOCM reported that on 13 November
               Québec&apos;s energy minister said the deal is not set in stone, and that on 16 November
               the Premier said it will not be renegotiated. On 17 November the Premier said he would
-              be patient while Québec reviews the deal. A meeting with Québec&apos;s premier is being
-              arranged. On 18 November the energy minister said the 31 December goal and 31 March
-              fallback have not changed. The province&apos;s stated industrial use is critical minerals. Mining
+              be patient while Québec reviews the deal. On 8 December the two premiers met in Toronto.
+              Québec is auditing the deal. It has not named the clauses it disputes. On 18 November the
+              energy minister said the 31 December goal and 31 March fallback have not changed. On 17
+              December the Premier announced the definitive agreements will be brought before the House
+              for debate and a vote before they are signed. The working aim is the end of March. Nothing
+              is signed. The province&apos;s stated industrial use is critical minerals. Mining
               matters, and it is first — a real constraint. Open People proposes to build a 500 MW
               Labrador AI campus on the same power. That campus is not confirmed as reserved megawatts, price,
               queue or policy preference.
@@ -461,6 +473,9 @@ export default function BriefPage() {
             "qcElectionResult",
             "saltwireParrott",
             "lactualiteTransition",
+            "govNlHouseVote17Dec",
+            "jdqPspp8Dec",
+            "cbcInnuApology26Nov",
           ])}
         />
         <aside className="mt-10 border-l-2 border-[var(--plasma)] bg-[var(--plasma-soft)] p-5 sm:p-6">
@@ -1396,10 +1411,11 @@ export default function BriefPage() {
       {/* ── 09 ── */}
       <DeskSection id="who" num="09 — Who we are" title="Open People.">
         <p className="desk-body">
-          Open People is an AI company in Newfoundland and Labrador. We propose to build a 500 MW
-          Labrador AI campus, and a research campus beside it: residencies, fellowships, gatherings,
-          in the spirit of the Perimeter Institute and the Banff Centre. Not approved, not funded, not
-          under construction.
+          Open People is an AI company in Newfoundland and Labrador. Tom Lane is the founder. He is
+          from St. John&apos;s, and he is building this in the open. We propose to build a 500 MW
+          Labrador AI campus, and a public-interest research campus beside it: residencies, fellowships,
+          gatherings, in the spirit of the Perimeter Institute and the Banff Centre. Not approved, not
+          funded, not under construction.
         </p>
         <p className="desk-body mt-5">
           We are not a party to the DCIA. We are the proponent of the campus. Partnership, if any,

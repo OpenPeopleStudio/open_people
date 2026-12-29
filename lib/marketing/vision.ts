@@ -38,7 +38,7 @@ export const VISION_SECTIONS = [
     num: "01 — The thesis",
     title: "A country-scale use of firm hydro.",
     plain:
-      "Canada needs compute it actually controls. The firm, clean power that can host it already exists in this province. The question is whether the country uses it that way — on the national grid, for sovereign AI — instead of treating Labrador as a leftover of one deal.",
+      "Canada needs compute it actually controls. The firm, clean power that can host it already exists in this province. We want the country to use it that way — on the national grid, for sovereign AI — instead of treating Labrador as a leftover of one deal.",
     technical:
       "Sovereign AI compute needs firm, carbon-free capacity and a path onto the national grid. Newfoundland and Labrador hydro is that kind of resource. This page proposes that national use. It does not say Ottawa or St. John’s has designated a site, reserved megawatts, or signed offtake.",
   },

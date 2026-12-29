@@ -33,7 +33,10 @@ describe("home front door", () => {
     expect(HOME_HEADLINE_COMPANY).toBe("An AI company.");
     expect(HOME_HEADLINE_CAMPUS).toBe("A proposed Labrador AI campus.");
     expect(HOME_LEDE_COMPANY).toMatch(/AI company in Newfoundland and Labrador/);
-    expect(HOME_LEDE_CAMPUS).toBe("The company proposes to build a 500 MW Labrador AI campus.");
+    expect(HOME_LEDE_COMPANY).toMatch(/founder/);
+    expect(HOME_LEDE_COMPANY).toMatch(/St\. John['’]s/);
+    expect(HOME_LEDE_CAMPUS).toMatch(/Open People proposes to build a 500 MW Labrador AI campus/);
+    expect(HOME_LEDE_CAMPUS).toMatch(/sovereign Canadian AI compute/);
     expect(HOME_TITLE).toBe("Open People — An AI company. A proposed Labrador AI campus.");
     expect(HOME_SEARCH_TITLE).toBe("Open People, an AI company in Newfoundland and Labrador");
     expect(HOME_SEARCH_TITLE).toMatch(/AI/);
@@ -113,6 +116,16 @@ describe("home front door", () => {
     expect(page).toMatch(/HOME_OTTAWA_HEADING/);
     expect(page).toMatch(/isedDataCentreCall/);
     expect(page).toMatch(/isedComputeStrategy/);
+  });
+
+  it("states the 85% public-cloud figure from CAMP, never 99%", () => {
+    expect(text).toMatch(
+      /85% of Canada's public cloud is held by three US firms \(Amazon 42%, Microsoft 31%, Alphabet 12%\)/,
+    );
+    expect(text).not.toMatch(/99% of Canada/);
+    expect(DESK_SOURCES.campPartingClouds.href).toMatch(/antimonopoly\.ca\/parting-clouds/);
+    expect(page).toMatch(/HOME_CLOUD/);
+    expect(page).toMatch(/campPartingClouds|HOME_WHY_SOURCES/);
   });
 
   it("puts Churchill Falls in a supporting section, not the opener", () => {

@@ -6,6 +6,7 @@ import {
   HOME_ASK_LABEL,
   HOME_CAMPUS_CANONICAL,
   HOME_CHURCHILL,
+  HOME_CLOUD,
   HOME_COMPANY_CLOSE,
   HOME_CONSENT,
   HOME_DESCRIPTION,
@@ -23,6 +24,8 @@ import {
   HOME_RESEARCH,
   HOME_SEARCH_TITLE,
   HOME_STATUS,
+  HOME_WHY,
+  HOME_WHY_SOURCES,
 } from "@/lib/marketing/home";
 import { sourceList } from "@/lib/desk";
 import { deskMetadata } from "@/lib/og/metadata";
@@ -39,6 +42,8 @@ const OTTAWA_SOURCES = sourceList([
   "isedComputeStrategy",
   "budget2026Compute",
 ]);
+
+const WHY_SOURCES = sourceList([...HOME_WHY_SOURCES]);
 
 export default function HomePage() {
   return (
@@ -82,8 +87,11 @@ export default function HomePage() {
     >
       <DeskSection id="company" num="01 — The company" title="Open People.">
         <p className="desk-body">{HOME_LEDE_COMPANY}</p>
+        <p className="desk-body mt-5">{HOME_WHY}</p>
+        <p className="desk-body mt-5">{HOME_CLOUD}</p>
         <p className="desk-body mt-5">{HOME_RESEARCH}</p>
         <p className="desk-body mt-5">{HOME_COMPANY_CLOSE}</p>
+        <SourceLinks sources={WHY_SOURCES} />
         <p className="mt-6">
           <Link href="/about" className="desk-link">
             About Open People

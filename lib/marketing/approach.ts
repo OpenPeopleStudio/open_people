@@ -1,7 +1,7 @@
 /** How Open People works. Rendered on /about. Public rules, not a second front door. */
 
 export const APPROACH_LEDE =
-  "Open People leads a proposed 500 MW Labrador AI campus and a research campus. The power record is the public evidence on the power. These rules are public so Hydro, nations, and capital can hold us to them.";
+  "Open People proposes to build a 500 MW Labrador AI campus and a public-interest research campus on Labrador hydro. Tom Lane, founder, is building that case in the open from St. John’s. These rules are public so Hydro, nations, and capital can hold us to them.";
 
 export const APPROACH_SECTIONS = [
   {
