@@ -4,7 +4,7 @@ Public-site notes, newest first. Not a changelog of the parked SaaS shell.
 
 ## 2026-12-29 — Content refresh, first slice (PR #42)
 
-Tom asked for a warmer picture of the aim: sovereign Canadian AI compute on Labrador hydro, a public-interest research campus, founder from St. John’s building in the open. First slice: home hero/why, `/about`, `/brief` intro. Desk currency through 29 Dec: 17 Dec House-vote-before-signing promise (CONFIRMED); Dec 31 goal still the DCIA text, working aim end of March (REPORTED); Wakeham–PSPP met 8 Dec in Toronto; 26 Nov Innu history letter (contact, not consent); 500 MW federal compute still unnamed. CAMP 85% cloud figure on home (CONFIRMED). Last verified stays 2026-10-14. Preview only; Tom merges.
+Tom asked for a warmer picture of the aim: sovereign Canadian AI compute on Labrador hydro, a public-interest research campus, founder from St. John’s making the case in the open. First slice: home hero/why, `/about`, `/brief` intro. Desk currency through 29 Dec: 17 Dec House-vote-before-signing promise (CONFIRMED); Dec 31 goal still the DCIA text, working aim end of March (REPORTED); Wakeham–PSPP met 8 Dec in Toronto; 26 Nov Innu history letter (contact, not consent); 500 MW federal compute still unnamed. CAMP 85% cloud figure on home (CONFIRMED). Slice-1 answers (5:00 PM NT): cut Perimeter and Banff names; keep the leftover-of-one-deal line and the power-working-at-home line; bolder first-person founder voice on home, `/about`, `/brief` intro. Last verified stays 2026-10-14. Preview only; Tom merges.
 
 ## 2026-11-19 — Data update: proposal to build
 

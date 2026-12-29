@@ -17,6 +17,7 @@ Folded into PR #42 (`cursor/data-update-2026-11-19`). Draft. Not merged.
 - **First slice (this pass):**
   - (a) Narrative refresh of the home hero and its why sections, `/about`, and `/brief` intro copy.
   - (b) Churchill River desk currency through 29 Dec 2026.
+  - (c) Tom, 29 Dec 5:00 PM NT: cut Perimeter and Banff names; keep leftover-of-one-deal and power-working-at-home lines; bolder first-person founder voice on home, `/about`, `/brief` intro.
 - **Later slices (not this pass):**
   - `/tracker` page chrome (the data spine is updated here; the page template is not redesigned).
   - `/engage` gate and Innu copy.

@@ -60,7 +60,7 @@ Each track page:
 - Top is the newest entry, plain and technical, with its cleared date and its label.
 - Then that track’s log.
 - Then links to its records.
-- `/build` also renders the research-campus section now in `VISION_SECTIONS` (`id: "research"`): residencies, fellowships, gatherings, with Perimeter Institute and the Banff Centre named as spirit.
+- `/build` also renders the research-campus section now in `VISION_SECTIONS` (`id: "research"`): residencies, fellowships, gatherings.
 - The page ends with **Work this track** and the printed address `tom@openpeople.ai`.
 
 ### Records

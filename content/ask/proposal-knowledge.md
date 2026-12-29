@@ -245,7 +245,7 @@ Scored pass or fail at month 8. Gates 1 to 6 must all pass for a go. Gate 7 pick
 ## The research campus
 
 - Proposed: a place where people from across Canada come to Newfoundland and Labrador, for a week or a year, to work on society's problems in the age of AI: work, health, law, democracy, language, the North. (CONFIRMED as proposed)
-- Formats: residencies, fellowships and short gatherings, modelled on Perimeter Institute and the Banff International Research Station. These are models, not partners. (CONFIRMED as stated)
+- Formats: residencies, fellowships and short gatherings. (CONFIRMED as proposed)
 - Open People would develop it with academic and philanthropic partners. None is named or signed. (CONFIRMED)
 - Cost: not estimated. (UNKNOWN)
 

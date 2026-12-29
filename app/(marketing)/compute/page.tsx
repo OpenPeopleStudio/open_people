@@ -91,8 +91,7 @@ export default function ComputePage() {
       <DeskSection id="research" title="A research campus beside it">
         <p className="desk-takeaway">
           Open People also leads a proposed research campus: residencies, fellowships, gatherings.
-          People from across Canada, on the problems society will face in the age of AI. In the
-          spirit of the Perimeter Institute and the Banff Centre — named as spirit, not as partners.
+          People from across Canada, on the problems society will face in the age of AI.
         </p>
         <Link href="/build" className="desk-kicker mt-6 inline-flex no-underline hover:underline">
           Build track →

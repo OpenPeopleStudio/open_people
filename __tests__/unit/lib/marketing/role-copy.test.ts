@@ -52,4 +52,13 @@ describe("Open People public role copy", () => {
     expect(brief).toMatch(/Partnership, if any, will be on terms each nation sets/);
     expect(brief).toMatch(/No nation has been asked about this project/);
   });
+
+  it("does not name Perimeter Institute or Banff Centre on public pages", () => {
+    const extra = ["content/ask/proposal-knowledge.md"];
+    for (const rel of [...PUBLIC_ROLE_FILES, ...extra]) {
+      const blob = readFileSync(resolve(ROOT, rel), "utf8");
+      expect(blob, rel).not.toMatch(/Perimeter/i);
+      expect(blob, rel).not.toMatch(/Banff/i);
+    }
+  });
 });

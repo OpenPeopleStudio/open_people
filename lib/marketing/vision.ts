@@ -38,7 +38,7 @@ export const VISION_SECTIONS = [
     num: "01 — The thesis",
     title: "A country-scale use of firm hydro.",
     plain:
-      "Canada needs compute it actually controls. The firm, clean power that can host it already exists in this province. We want the country to use it that way — on the national grid, for sovereign AI — instead of treating Labrador as a leftover of one deal.",
+      "The power is here. The decisions about it should be made here. The value should stay here. Canada needs compute it actually controls. The firm, clean power that can host it already exists in this province. We want the country to use it that way — on the national grid, for sovereign AI — instead of treating Labrador as a leftover of one deal.",
     technical:
       "Sovereign AI compute needs firm, carbon-free capacity and a path onto the national grid. Newfoundland and Labrador hydro is that kind of resource. This page proposes that national use. It does not say Ottawa or St. John’s has designated a site, reserved megawatts, or signed offtake.",
   },
@@ -56,9 +56,9 @@ export const VISION_SECTIONS = [
     num: "03 — A research campus",
     title: "People, not only machines.",
     plain:
-      "Open People also leads a proposed research campus: people from across Canada coming to work on the problems society will face in the age of AI. Residencies, fellowships, gatherings. In the spirit of the Perimeter Institute and the Banff Centre — a Canadian house for hard questions, not a visitor gallery for a data hall.",
+      "Open People also leads a proposed research campus: people from across Canada coming to work on the problems society will face in the age of AI. Residencies, fellowships, gatherings. A house for hard questions, not a visitor gallery for a data hall.",
     technical:
-      "Open People is the proponent of a proposed research campus in Newfoundland and Labrador, aimed at national participation: residencies, fellowships, and gatherings on the societal problems of the AI age. Perimeter Institute and the Banff Centre are named as spirit, not as partners, hosts, or funders. No programme size, calendar, or endowment is published here.",
+      "Open People is the proponent of a proposed research campus in Newfoundland and Labrador, aimed at national participation: residencies, fellowships, and gatherings on the societal problems of the AI age. No programme size, calendar, or endowment is published here.",
   },
   {
     id: "near-term",

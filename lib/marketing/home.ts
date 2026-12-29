@@ -9,10 +9,10 @@ export const HOME_HEADLINE_COMPANY = "An AI company.";
 export const HOME_HEADLINE_CAMPUS = "A proposed Labrador AI campus.";
 
 export const HOME_LEDE_COMPANY =
-  "Open People is an AI company in Newfoundland and Labrador. Tom Lane is the founder. He is from St. John’s, and he is building this in the open.";
+  "I am Tom Lane. I am the founder. I am from St. John’s. Open People is an AI company in Newfoundland and Labrador. I am making this case in the open.";
 
 export const HOME_LEDE_CAMPUS =
-  "Open People proposes to build a 500 MW Labrador AI campus. The plan is sovereign Canadian AI compute on Labrador hydro — this province’s power working at home for the people who live here.";
+  "Open People proposes to build a 500 MW Labrador AI campus. The plan is sovereign Canadian AI compute on Labrador hydro — this province’s power working at home for the people who live here. The power is here. The decisions about it should be made here. The value should stay here.";
 
 export const HOME_ASK_LABEL = "Ask the proposal";
 
@@ -38,13 +38,13 @@ export const HOME_STATUS =
   "It is not approved. It is not funded. It is not under construction. Mines and existing industry are real constraints on the same power.";
 
 export const HOME_WHY =
-  "Canada needs compute it actually controls. We want a public-interest research campus beside the machines — people from across the country, on this land, working on the problems the age of AI will raise.";
+  "Canada needs compute it actually controls. We will make that case from here.";
 
 export const HOME_CLOUD =
   "85% of Canada's public cloud is held by three US firms (Amazon 42%, Microsoft 31%, Alphabet 12%).";
 
 export const HOME_RESEARCH =
-  "Beside the campus we propose a public-interest research campus: residencies, fellowships, gatherings, in the spirit of the Perimeter Institute and the Banff Centre.";
+  "We want a public-interest research campus beside the machines: residencies, fellowships, gatherings. People from across the country, on this land, working on the problems the age of AI will raise.";
 
 export const HOME_OTTAWA_HEADING = "Budget 2026 plans access to 500 MW of sovereign AI compute";
 

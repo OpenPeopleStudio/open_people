@@ -282,8 +282,9 @@ export default function BriefPage() {
           plain={
             <p>
               This is a public case for keeping firm Churchill Falls and Gull Island power for loads
-              that live in Newfoundland and Labrador. We want that power working at home. Open People
-              is making the case in the open. The province generates about{" "}
+              that live in Newfoundland and Labrador. We want that power working at home. The power is
+              here. The decisions about it should be made here. The value should stay here. We will
+              make that case in the open. The province generates about{" "}
               <Fig id="a">
                 43 <Term k="twh">TWh</Term>
               </Fig>{" "}
@@ -1411,11 +1412,9 @@ export default function BriefPage() {
       {/* ── 09 ── */}
       <DeskSection id="who" num="09 — Who we are" title="Open People.">
         <p className="desk-body">
-          Open People is an AI company in Newfoundland and Labrador. Tom Lane is the founder. He is
-          from St. John&apos;s, and he is building this in the open. We propose to build a 500 MW
+          I am Tom Lane. I founded Open People in St. John&apos;s. We propose to build a 500 MW
           Labrador AI campus, and a public-interest research campus beside it: residencies, fellowships,
-          gatherings, in the spirit of the Perimeter Institute and the Banff Centre. Not approved, not
-          funded, not under construction.
+          gatherings. Not approved, not funded, not under construction.
         </p>
         <p className="desk-body mt-5">
           We are not a party to the DCIA. We are the proponent of the campus. Partnership, if any,

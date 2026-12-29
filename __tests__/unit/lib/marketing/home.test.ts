@@ -35,8 +35,14 @@ describe("home front door", () => {
     expect(HOME_LEDE_COMPANY).toMatch(/AI company in Newfoundland and Labrador/);
     expect(HOME_LEDE_COMPANY).toMatch(/founder/);
     expect(HOME_LEDE_COMPANY).toMatch(/St\. John['’]s/);
+    expect(HOME_LEDE_COMPANY).toMatch(/\bI am Tom Lane\b/);
     expect(HOME_LEDE_CAMPUS).toMatch(/Open People proposes to build a 500 MW Labrador AI campus/);
     expect(HOME_LEDE_CAMPUS).toMatch(/sovereign Canadian AI compute/);
+    expect(HOME_LEDE_CAMPUS).toMatch(
+      /this province['’]s power working at home for the people who live here/,
+    );
+    expect(text).not.toMatch(/Perimeter/i);
+    expect(text).not.toMatch(/Banff/i);
     expect(HOME_TITLE).toBe("Open People — An AI company. A proposed Labrador AI campus.");
     expect(HOME_SEARCH_TITLE).toBe("Open People, an AI company in Newfoundland and Labrador");
     expect(HOME_SEARCH_TITLE).toMatch(/AI/);

@@ -84,7 +84,7 @@ Tom: Open People is the proponent. `/brief`, `/compute`, `/about` (plus home/app
 
 ## 0.5.6 — 2026-10-22 — Public vision thesis (first slice)
 
-`/vision` is the public thesis, not the four-sentence-only page. Dual (Plain / Technical). Proposed 500 MW Labrador campus, in feasibility. Research campus in the spirit of Perimeter and Banff. Near-term: feasibility on costs and impact. No funding ask, no dollar figures, no named customers. `/letter` untouched. Home, brief, compute, about left for later slices.
+`/vision` is the public thesis, not the four-sentence-only page. Dual (Plain / Technical). Proposed 500 MW Labrador campus, in feasibility. Research campus: residencies, fellowships, gatherings. Near-term: feasibility on costs and impact. No funding ask, no dollar figures, no named customers. `/letter` untouched. Home, brief, compute, about left for later slices.
 
 ## 0.5.5 — 2026-10-14 — Desk facts pass: tracker, costs, brief
 
