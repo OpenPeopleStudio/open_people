@@ -36,11 +36,29 @@ describe("Open People public role copy", () => {
     }
   });
 
+  it("does not leave a stale Innu no-meeting line on public pages", () => {
+    for (const rel of PUBLIC_ROLE_FILES) {
+      const blob = readFileSync(resolve(ROOT, rel), "utf8");
+      expect(blob, rel).not.toMatch(/No meeting is scheduled/i);
+      expect(blob, rel).not.toMatch(/nothing is scheduled/i);
+      expect(blob, rel).not.toMatch(/no meeting with the Premier is scheduled/i);
+    }
+  });
+
   it("keeps /brief as proponent of the proposed campus", () => {
     const brief = readFileSync(resolve(ROOT, "app/(marketing)/brief/page.tsx"), "utf8");
     expect(brief).toMatch(/Open People leads/i);
     expect(brief).toMatch(/proponent/i);
     expect(brief).toMatch(/Partnership, if any, will be on terms each nation sets/);
     expect(brief).toMatch(/No nation has been asked about this project/);
+  });
+
+  it("does not name Perimeter Institute or Banff Centre on public pages", () => {
+    const extra = ["content/ask/proposal-knowledge.md"];
+    for (const rel of [...PUBLIC_ROLE_FILES, ...extra]) {
+      const blob = readFileSync(resolve(ROOT, rel), "utf8");
+      expect(blob, rel).not.toMatch(/Perimeter/i);
+      expect(blob, rel).not.toMatch(/Banff/i);
+    }
   });
 });

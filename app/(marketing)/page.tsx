@@ -6,6 +6,7 @@ import {
   HOME_ASK_LABEL,
   HOME_CAMPUS_CANONICAL,
   HOME_CHURCHILL,
+  HOME_CLOUD,
   HOME_COMPANY_CLOSE,
   HOME_CONSENT,
   HOME_DESCRIPTION,
@@ -14,6 +15,7 @@ import {
   HOME_ISED_CRITERIA,
   HOME_LEDE_CAMPUS,
   HOME_LEDE_COMPANY,
+  HOME_OTTAWA_BUDGET,
   HOME_OTTAWA_CALL,
   HOME_OTTAWA_HEADING,
   HOME_OTTAWA_STRATEGY,
@@ -22,6 +24,8 @@ import {
   HOME_RESEARCH,
   HOME_SEARCH_TITLE,
   HOME_STATUS,
+  HOME_WHY,
+  HOME_WHY_SOURCES,
 } from "@/lib/marketing/home";
 import { sourceList } from "@/lib/desk";
 import { deskMetadata } from "@/lib/og/metadata";
@@ -36,7 +40,10 @@ const OTTAWA_SOURCES = sourceList([
   "isedDataCentreCall",
   "isedDataCentreIntake",
   "isedComputeStrategy",
+  "budget2026Compute",
 ]);
+
+const WHY_SOURCES = sourceList([...HOME_WHY_SOURCES]);
 
 export default function HomePage() {
   return (
@@ -80,8 +87,11 @@ export default function HomePage() {
     >
       <DeskSection id="company" num="01 — The company" title="Open People.">
         <p className="desk-body">{HOME_LEDE_COMPANY}</p>
+        <p className="desk-body mt-5">{HOME_WHY}</p>
+        <p className="desk-body mt-5">{HOME_CLOUD}</p>
         <p className="desk-body mt-5">{HOME_RESEARCH}</p>
         <p className="desk-body mt-5">{HOME_COMPANY_CLOSE}</p>
+        <SourceLinks sources={WHY_SOURCES} />
         <p className="mt-6">
           <Link href="/about" className="desk-link">
             About Open People
@@ -89,7 +99,7 @@ export default function HomePage() {
         </p>
       </DeskSection>
 
-      <DeskSection id="campus" num="02 — The campus" title="Proposed. In feasibility.">
+      <DeskSection id="campus" num="02 — The campus" title="A proposal to build.">
         <p className="desk-body">{HOME_POWER_CONTEXT}</p>
         <p className="desk-body mt-5">{HOME_CAMPUS_CANONICAL}</p>
         <p className="desk-body mt-5">{HOME_POWER_LINE}</p>
@@ -106,7 +116,8 @@ export default function HomePage() {
       </DeskSection>
 
       <DeskSection id="ottawa" num="03 — Ottawa" title={HOME_OTTAWA_HEADING}>
-        <p className="desk-body">{HOME_OTTAWA_CALL}</p>
+        <p className="desk-body">{HOME_OTTAWA_BUDGET}</p>
+        <p className="desk-body mt-5">{HOME_OTTAWA_CALL}</p>
         <p className="desk-body mt-5">{HOME_ISED_CRITERIA}</p>
         <p className="desk-body mt-5">{HOME_OTTAWA_STRATEGY}</p>
         <SourceLinks sources={OTTAWA_SOURCES} />

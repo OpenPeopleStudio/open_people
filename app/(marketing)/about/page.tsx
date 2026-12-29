@@ -7,9 +7,9 @@ import { APPROACH_LEDE, APPROACH_SECTIONS } from "@/lib/marketing/approach";
 import { VISION_CONTACT, VISION_SECTIONS, VISION_SENTENCES } from "@/lib/marketing/vision";
 
 export const metadata: Metadata = {
-  title: "About our Churchill Falls work",
+  title: "About Open People and the Labrador AI campus",
   description:
-    "Open People is building a proposed 500 MW Labrador AI campus and a research campus, in feasibility. Tom Lane, St. John’s.",
+    "I am Tom Lane, founder, from St. John’s. Open People proposes to build a 500 MW Labrador AI campus and a public-interest research campus.",
 };
 
 const COMPANY_SECTIONS = VISION_SECTIONS.filter(
@@ -38,10 +38,12 @@ export default function AboutPage() {
       <DeskSection id="who" num="01 — Who" title="Open People leads the proposed campus.">
         <div className="space-y-5 desk-body">
           <p>
-            Open People is a Newfoundland and Labrador company. Tom Lane is the founder. We lead a
-            proposed 500 MW AI data campus in Labrador, and a research campus beside it. Partnership,
-            if any, will be on terms each nation sets. No nation has been asked about this project. Capital is
-            unnamed here. That structure is proposed, not signed.
+            I am Tom Lane. I founded Open People in St. John’s. We propose to build a 500 MW Labrador
+            AI campus, and a public-interest research campus beside it. The power is here. The decisions
+            about it should be made here. The value should stay here. I am making this case in the open:
+            the limits, and the numbers, on this site. Partnership, if any, will be on terms each nation
+            sets. No nation has been asked about this project. Capital is unnamed here. That structure is
+            proposed, not signed.
           </p>
           <p>
             Write to{" "}
