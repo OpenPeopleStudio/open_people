@@ -410,6 +410,84 @@ export const DESK_SOURCES = {
     date: "2026-11-05",
     kind: "primary",
   },
+  campPartingClouds: {
+    id: "camp-parting-clouds",
+    label:
+      "Canadian Anti-Monopoly Project — Parting Clouds: Creating a Competitive Marketplace for Compute, June 2026 (85% of Canada's public cloud: Amazon 42%, Microsoft 31%, Alphabet 12%)",
+    href: "https://antimonopoly.ca/parting-clouds-creating-a-competitive-marketplace-for-compute/",
+    date: "2026-06-02",
+    kind: "scholarship",
+  },
+  gcCloudWhitePaper: {
+    id: "gc-cloud-white-paper",
+    label:
+      "Government of Canada — White paper: Data sovereignty and public cloud (digital sovereignty)",
+    href: "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/cloud-services/digital-sovereignty/gc-white-paper-data-sovereignty-public-cloud.html",
+    date: "2018-01-01",
+    kind: "primary",
+  },
+  cbcInnuApology26Nov: {
+    id: "cbc-innu-apology-1126",
+    label:
+      "CBC — N.L. apologizes, says it now accepts Innu history dates back more than 300 years, 26 Nov 2026",
+    href: "https://www.cbc.ca/news/canada/newfoundland-labrador/n-l-apologizes-says-it-now-accepts-innu-history-dates-back-more-than-300-years-9.7437647",
+    date: "2026-11-26",
+    kind: "press",
+  },
+  vocmInnuApology27Nov: {
+    id: "vocm-innu-apology-1127",
+    label:
+      "VOCM — Recognition of Innu’s Presence in Labrador ‘Another Step in the Right Direction,’ says Premier, 27 Nov 2026",
+    href: "https://vocm.com/2026/11/27/318025/",
+    date: "2026-11-27",
+    kind: "press",
+  },
+  jdqPspp8Dec: {
+    id: "jdq-pspp-1208",
+    label:
+      "Journal de Québec — Rencontre avec le PM de Terre-Neuve: PSPP veut «faire fonctionner» Churchill Falls, 8 Dec 2026",
+    href: "https://www.journaldequebec.com/2026/12/08/rencontre-avec-le-pm-de-terre-neuve--pspp-veut--faire-fonctionner--churchill-falls",
+    date: "2026-12-08",
+    kind: "press",
+  },
+  vocmQcMeet9Dec: {
+    id: "vocm-qc-meet-1209",
+    label: "VOCM — Quebec Premier Positive Following Meeting with Wakeham, 9 Dec 2026",
+    href: "https://vocm.com/2026/12/09/quebec-premier-positive-following-meeting-with-wakeham/",
+    date: "2026-12-09",
+    kind: "press",
+  },
+  govNlHouseVote17Dec: {
+    id: "govnl-exec-1217",
+    label:
+      "Government of NL — Premier Wakeham Announces Churchill Falls Definitive Agreements to be Voted on in the House of Assembly Before Signing, 17 Dec 2026",
+    href: "https://www.gov.nl.ca/releases/2026/exec/1217n05/",
+    date: "2026-12-17",
+    kind: "primary",
+  },
+  nlhNegotiatingReview17Dec: {
+    id: "nlh-review-1217",
+    label:
+      "NL Hydro — Churchill Falls Negotiating Team Reaffirms DCIA Represents Best Deal for Newfoundland and Labrador, 17 Dec 2026",
+    href: "https://nlhydro.com/churchill-falls-negotiating-team-reaffirms-dcia-represents-best-deal-for-newfoundland-and-labrador/",
+    date: "2026-12-17",
+    kind: "utility",
+  },
+  vocmHouseVote17Dec: {
+    id: "vocm-house-1217",
+    label:
+      "VOCM — Premier says Definitive Agreements on Churchill Falls Will be Brought to House of Assembly for Vote, 17 Dec 2026",
+    href: "https://vocm.com/2026/12/17/premier-says-definitive-agreements-on-churchill-falls-will-be-brought-to-house-of-assembly-for-vote/",
+    date: "2026-12-17",
+    kind: "press",
+  },
+  cbcHouseVote17Dec: {
+    id: "cbc-house-1217",
+    label: "CBC — Wakeham says MHAs will get to vote on finalized Churchill Falls deal, 17 Dec 2026",
+    href: "https://www.cbc.ca/news/canada/newfoundland-labrador/wakeham-reopen-house-final-vote-9.7466070",
+    date: "2026-12-17",
+    kind: "press",
+  },
   budget2026Compute: {
     id: "budget-2026-compute",
     label: "Budget 2026, chapter 5 — access to 500 MW of sovereign AI compute",

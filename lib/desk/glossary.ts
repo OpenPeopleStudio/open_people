@@ -39,7 +39,7 @@ const GLOSSARY_DATA = {
     term: "framework",
     what: "A paper that sets out how later contracts will be written, without being those contracts.",
     why: "The House voted on a framework. Voters have not seen the binding text the framework points to.",
-    where: { href: "/tracker#house-return", label: "Tracker · No promised vote" },
+    where: { href: "/tracker#house-return", label: "Tracker · House vote before signing" },
   },
   "firm-power": {
     term: "firm power",

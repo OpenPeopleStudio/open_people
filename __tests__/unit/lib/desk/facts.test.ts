@@ -223,12 +223,14 @@ describe("horizon desk facts — 22 Sep 2026 verification pass", () => {
     expect(window?.body.plain).toMatch(/exclusive/i);
   });
 
-  it("carries the no-promised-vote gap and the Québec Innu file as open rows", () => {
+  it("records the 17 Dec House-vote promise and the Québec Innu file as open rows", () => {
     const back = TRACKER_ITEMS.find((item) => item.id === "house-return");
     expect(back?.status).toBe("open");
+    expect(back?.title).toMatch(/House will vote before signing/);
     expect(back?.body.technical).toMatch(/would not commit to a vote/);
     expect(back?.body.technical).toMatch(/16, nays 21/);
     expect(back?.sources).toContain("hansard28Oct");
+    expect(back?.sources).toContain("govNlHouseVote17Dec");
     expect(`${back?.title} ${back?.body.plain}`).not.toMatch(/back to the House|comes back/i);
     expect(back?.body.technical).toMatch(/UNKNOWN/);
     const qcInnu = TRACKER_ITEMS.find((item) => item.id === "qc-innu");
@@ -280,6 +282,8 @@ describe("horizon desk facts — 14 Oct 2026 verification pass", () => {
     expect(row?.sources).toContain("cbcWilliamsTerms");
     expect(row?.body.plain).toMatch(/coming based on the DCIA/);
     expect(row?.sources).toContain("hansard17Nov");
+    expect(row?.body.plain).toMatch(/17 December/);
+    expect(row?.sources).toContain("nlhNegotiatingReview17Dec");
   });
 
   it("treats 31 December as a soft target that can run to the 31 March 2027 Term", () => {
@@ -311,7 +315,8 @@ describe("horizon desk facts — 14 Oct 2026 verification pass", () => {
     expect(qc?.body.technical).not.toMatch(/to be sworn in/);
     expect(qc?.body.technical).toMatch(/no decision/i);
     expect(qc?.body.plain).toMatch(/patient/);
-    expect(qc?.body.plain).toMatch(/no date is public/);
+    expect(qc?.body.plain).toMatch(/8 December/);
+    expect(qc?.body.plain).toMatch(/Toronto/);
     expect(qc?.body.plain).toMatch(/Phnom Penh/);
     expect(qc?.body.technical).toMatch(/Whether Churchill Falls was debated or voted in the National Assembly: UNKNOWN/);
     expect(qc?.sources).toEqual(
@@ -324,6 +329,7 @@ describe("horizon desk facts — 14 Oct 2026 verification pass", () => {
         "vocmRenegotiate16Nov",
         "cbcPatient17Nov",
         "laPresseCarneyPspp15Nov",
+        "jdqPspp8Dec",
       ]),
     );
   });
@@ -342,8 +348,11 @@ describe("horizon desk facts — 14 Oct 2026 verification pass", () => {
         "hansard28Oct",
         "saltwireHouseOct28",
         "hansard17Nov",
+        "govNlHouseVote17Dec",
       ]),
     );
+    expect(back?.body.plain).toMatch(/17 December/);
+    expect(back?.body.plain).toMatch(/before they are signed/);
     expect(`${back?.title} ${back?.body.plain}`).not.toMatch(/back to the House|comes back/i);
   });
 
@@ -351,8 +360,11 @@ describe("horizon desk facts — 14 Oct 2026 verification pass", () => {
     const innu = TRACKER_ITEMS.find((item) => item.id === "innu");
     expect(innu?.when).toMatch(/4 Nov/);
     expect(innu?.when).toMatch(/19 Nov/);
+    expect(innu?.when).toMatch(/26 Nov/);
     expect(innu?.body.plain).toMatch(/4 November/);
     expect(innu?.body.plain).toMatch(/19 November/);
+    expect(innu?.body.plain).toMatch(/26 November/);
+    expect(innu?.body.plain).toMatch(/time immemorial/);
     expect(innu?.body.plain).toMatch(/Sheshatshiu/);
     expect(innu?.body.plain).toMatch(/contact, not consent/);
     expect(innu?.body.plain).toMatch(/Partnership remains open/);
@@ -362,7 +374,13 @@ describe("horizon desk facts — 14 Oct 2026 verification pass", () => {
     expect(innu?.body.technical).toMatch(/yet to contact/);
     expect(innu?.body.technical).toMatch(/Premier’s statement only|Premier's statement only/);
     expect(innu?.sources).toEqual(
-      expect.arrayContaining(["vocmInnuNov4", "vocmInnuMeet", "ntvInnuNov4", "hansard19Nov"]),
+      expect.arrayContaining([
+        "vocmInnuNov4",
+        "vocmInnuMeet",
+        "ntvInnuNov4",
+        "hansard19Nov",
+        "cbcInnuApology26Nov",
+      ]),
     );
   });
 

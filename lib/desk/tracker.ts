@@ -21,18 +21,18 @@ export const TRACKER_ITEMS: DeskItem[] = [
   {
     id: "material-terms-lock",
     title: "Material terms will not be reopened",
-    when: "6 Oct · 17 Nov 2026",
+    when: "6 Oct · 17 Nov · 17 Dec 2026",
     status: "open",
     lastVerified: DESK_VERIFIED,
     href: "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-quebec-churchill-falls-9.7371016",
     hrefLabel: "CBC — Williams and Wakeham, 6 Oct",
     body: {
       plain:
-        "NL Hydro’s CEO says the two utilities already agreed the material terms and will not reopen them. About 17 or 18 definitive agreements are still being finished. On 17 November the energy minister said those agreements are coming based on the DCIA, with small language still to be worked out. That is a utility and ministerial posture, not signed contracts.",
+        "NL Hydro’s CEO says the two utilities already agreed the material terms and will not reopen them. About 17 or 18 definitive agreements are still being finished. On 17 November the energy minister said those agreements are coming based on the DCIA, with small language still to be worked out. On 17 December NL Hydro’s negotiating team reaffirmed the DCIA after reviewing comments from former IRC members. That is a utility and ministerial posture, not signed contracts.",
       technical:
-        "CBC, 6 Oct 2026: Newfoundland and Labrador Hydro president Jennifer Williams said the 2026 agreement “dealt with all the material issues between the two utilities” and that both utilities have agreed they will not renegotiate the material terms already agreed. Premier Wakeham said there are around 17 to 18 definitive agreements still being worked. Liberal leader Hogan called Williams’s no-renegotiation line “troubling”. These are reported positions. Hansard, 17 Nov 2026 (CONFIRMED): Energy Minister Parrott said “The definitive agreements are coming and they are coming based on the DCIA. The DCIA lays out the material terms for the contract.” He also said small language is still to be worked out. The Definitive Agreements are not signed.",
+        "CBC, 6 Oct 2026: Newfoundland and Labrador Hydro president Jennifer Williams said the 2026 agreement “dealt with all the material issues between the two utilities” and that both utilities have agreed they will not renegotiate the material terms already agreed. Premier Wakeham said there are around 17 to 18 definitive agreements still being worked. Liberal leader Hogan called Williams’s no-renegotiation line “troubling”. These are reported positions. Hansard, 17 Nov 2026 (CONFIRMED): Energy Minister Parrott said “The definitive agreements are coming and they are coming based on the DCIA. The DCIA lays out the material terms for the contract.” He also said small language is still to be worked out. NL Hydro, 17 Dec 2026 (CONFIRMED): the Churchill Falls Negotiating Team published a review of 10 items raised by former Independent Review Committee members on 7 December and reaffirmed that the DCIA “represents the best deal for Newfoundland and Labrador.” The Definitive Agreements are not signed.",
     },
-    sources: ["cbcWilliamsTerms", "hansard17Nov", "vocmComing18Nov"],
+    sources: ["cbcWilliamsTerms", "hansard17Nov", "vocmComing18Nov", "nlhNegotiatingReview17Dec"],
   },
   {
     id: "house",
@@ -52,17 +52,17 @@ export const TRACKER_ITEMS: DeskItem[] = [
   },
   {
     id: "house-return",
-    title: "No promised vote on the final contracts",
-    when: "18 Sep · 28 Oct · 17 Nov 2026",
+    title: "Premier says House will vote before signing",
+    when: "18 Sep · 28 Oct · 17 Dec 2026",
     status: "open",
     lastVerified: DESK_VERIFIED,
-    href: "https://www.gov.nl.ca/releases/2026/exec/1028n03/",
-    hrefLabel: "Government of NL, 28 Oct",
+    href: "https://www.gov.nl.ca/releases/2026/exec/1217n05/",
+    hrefLabel: "Government of NL, 17 Dec",
     body: {
       plain:
-        "On 28 October the government said the finished contracts will be tabled, with briefings and a proposed special debate. It has not promised MHAs a vote before those contracts are completed. Gary Smith is lead negotiator. Barry Perry stays on as special advisor. On 28 October an Opposition motion asked for a debate and vote on the final agreements before they are signed. It was defeated 16–21. On 17 November the energy minister said the definitive agreements are coming based on the DCIA, with small language still to be worked out.",
+        "On 17 December the Premier announced the definitive agreements will be brought before the House of Assembly for debate and a vote before they are signed. That is a new promise. It is not a vote yet. Gary Smith is lead negotiator. Barry Perry stays on as special advisor. On 28 October an Opposition motion asked for a debate and vote on the final agreements before they are signed. It was defeated 16–21. On 17 November the energy minister said the definitive agreements are coming based on the DCIA, with small language still to be worked out.",
       technical:
-        "On 18 September 2026 Premier Wakeham would not commit to a vote on the definitive agreements (NTV; VOCM). The Oversight Committee (Dan Levert, Julia Mullaley, Mike Jardine) stays on. Liberal leader Hogan called the absence of a further approval mechanism “discouraging”; NDP leader Dinn noted movement on PUB involvement. The NDP’s three unmet conditions (17 Sep): PUB-appointed oversight experts, a debate and vote on the final agreements, Innu approval. On 28 October the Government of NL said that, once completed, the definitive agreements will be tabled, Members will get technical briefings, and government will propose a special debate. The three Oversight Committee members continue. The province is reviewing recommendations from the Chair of the PUB on adding members to that committee. Barry Perry moves from lead negotiator to Special Advisor. Gary Smith, former executive vice-president of operations and technology at Fortis Inc. and former president and CEO of Newfoundland Power, is lead negotiator. Hansard, 28 Oct 2026, p. 2886: Official Opposition private Member’s resolution (J. Hogan) asking that final DCIA / Churchill River agreements come to the House for debate and a vote before they are signed or binding; defeated on Division, ayes 16, nays 21. Saltwire/Telegram, 28 Oct 2026 (REPORTED): debate after the agreements are finalized; no vote to pass them. Hansard, 17 Nov 2026 (CONFIRMED): Parrott said the definitive agreements are “coming based on the DCIA,” with small language still to be worked out. VOCM, 17 Nov 2026 (REPORTED): Opposition ministers were asked repeatedly whether final agreements would come back to the House before they were signed. Hansard, 18 and 24 Nov 2026 (CONFIRMED, partially edited): referendum questions continued; nothing was voted on Churchill Falls in this window. UNKNOWN: whether the definitive agreements will be voted on.",
+        "On 18 September 2026 Premier Wakeham would not commit to a vote on the definitive agreements (NTV; VOCM). The Oversight Committee (Dan Levert, Julia Mullaley, Mike Jardine) stays on. Liberal leader Hogan called the absence of a further approval mechanism “discouraging”; NDP leader Dinn noted movement on PUB involvement. The NDP’s three unmet conditions (17 Sep): PUB-appointed oversight experts, a debate and vote on the final agreements, Innu approval. On 28 October the Government of NL said that, once completed, the definitive agreements will be tabled, Members will get technical briefings, and government will propose a special debate. Barry Perry moves from lead negotiator to Special Advisor. Gary Smith, former executive vice-president of operations and technology at Fortis Inc. and former president and CEO of Newfoundland Power, is lead negotiator. Hansard, 28 Oct 2026, p. 2886: Official Opposition private Member’s resolution (J. Hogan) asking that final DCIA / Churchill River agreements come to the House for debate and a vote before they are signed or binding; defeated on Division, ayes 16, nays 21. Saltwire/Telegram, 28 Oct 2026 (REPORTED): debate after the agreements are finalized; no vote to pass them. Hansard, 17 Nov 2026 (CONFIRMED): Parrott said the definitive agreements are “coming based on the DCIA,” with small language still to be worked out. Government of NL, 17 Dec 2026 (CONFIRMED): Premier Wakeham announced the definitive agreements “will be brought before the House of Assembly for debate and a vote before they are signed.” VOCM, 17 Dec 2026 (REPORTED): he could not say when; the House is scheduled to sit in mid-February; the agreements need to be completed first; the aim is to have them completed by the end of March. CBC, 17 Dec 2026 (REPORTED): “let’s vote on them before we sign them.” The House last sat 26 November and is in recess. UNKNOWN: the date of that vote. The agreements are not signed.",
     },
     sources: [
       "ntvVote",
@@ -75,21 +75,24 @@ export const TRACKER_ITEMS: DeskItem[] = [
       "vocmQp17Nov",
       "hansard18Nov",
       "hansard24Nov",
+      "govNlHouseVote17Dec",
+      "vocmHouseVote17Dec",
+      "cbcHouseVote17Dec",
     ],
   },
   {
     id: "binding-window",
     title: "Binding contracts still unsigned",
-    when: "~31 Dec 2026 / term to ~31 Mar 2027",
+    when: "~31 Dec 2026 / working aim ~31 Mar 2027",
     status: "open",
     lastVerified: DESK_VERIFIED,
     href: "https://www.assembly.nl.ca/HouseBusiness/Hansard/ga51session1/26-11-18.htm",
     hrefLabel: "Hansard, 18 Nov — no extension",
     body: {
       plain:
-        "The parties still say they want the real contracts around year-end. That date is a goal. On 18 November the energy minister told the House the 31 December goal and the 31 March fallback have not been extended. The mines minister has said slipping past 31 December is not the end of the world: the framework clock can run to 31 March 2027. While it runs, Hydro-Québec holds exclusive rights on Gull Island.",
+        "The DCIA still names 31 December as the goal. On 18 November the energy minister told the House that date and the 31 March fallback have not been extended. On 17 December the Premier said the working aim is to complete the definitive agreements by the end of March, then bring them before the House before they are signed. The mines minister has said slipping past 31 December is not the end of the world. While the framework runs, Hydro-Québec holds exclusive rights on Gull Island. Nothing is signed.",
       technical:
-        "DCIA Article 2.1 sets the goal of entering into Definitive Agreements by 31 December 2026 and in any event by the end of the Term. Under §6.3(a) the Term ends on the earliest of execution of the Definitive Agreements, mutual termination, or 31 March 2027 (unless mutually extended in writing). §6.3(b) grants Hydro-Québec exclusivity on Gull Island during the Term. Saltwire/Telegram, 9 Oct 2026, quoting Mines and Energy Minister Lloyd Parrott: if the deal cannot be done by 31 December, “that’s not the end of the world.” No loadable Saltwire URL in this pass — cited by outlet and date. Hansard, 18 Nov 2026 (CONFIRMED, partially edited): Parrott said “there has been no extension” and “We never extended the date.” The goal remains 31 December, with 31 March as the fallback. VOCM, 23 Nov 2026 (REPORTED): the fall fiscal update books no Churchill Falls income. Government of NL, 23 Nov 2026 (CONFIRMED): a projected surplus of $78 million; the ministerial statement names Churchill River developments as a reason for optimism, not booked revenue. Until those PPAs exist, public retain megawatts are not a signed industrial queue.",
+        "DCIA Article 2.1 sets the goal of entering into Definitive Agreements by 31 December 2026 and in any event by the end of the Term. Under §6.3(a) the Term ends on the earliest of execution of the Definitive Agreements, mutual termination, or 31 March 2027 (unless mutually extended in writing). §6.3(b) grants Hydro-Québec exclusivity on Gull Island during the Term. Saltwire/Telegram, 9 Oct 2026, quoting Mines and Energy Minister Lloyd Parrott: if the deal cannot be done by 31 December, “that’s not the end of the world.” No loadable Saltwire URL in this pass — cited by outlet and date. Hansard, 18 Nov 2026 (CONFIRMED, partially edited): Parrott said “there has been no extension” and “We never extended the date.” Government of NL, 17 Dec 2026 (CONFIRMED): a House vote before signing. VOCM, 17 Dec 2026 (REPORTED): the Premier’s aim is to have the definitive agreements “completed by the end of March.” That is a working aim, not a written extension of the DCIA dates. VOCM, 23 Nov 2026 (REPORTED): the fall fiscal update books no Churchill Falls income. Government of NL, 23 Nov 2026 (CONFIRMED): a projected surplus of $78 million; the ministerial statement names Churchill River developments as a reason for optimism, not booked revenue. Until those PPAs exist, public retain megawatts are not a signed industrial queue.",
     },
     sources: [
       "dciaHq",
@@ -98,21 +101,23 @@ export const TRACKER_ITEMS: DeskItem[] = [
       "hansard18Nov",
       "vocmFiscalUpdate23Nov",
       "govNlFallUpdate23Nov",
+      "govNlHouseVote17Dec",
+      "vocmHouseVote17Dec",
     ],
   },
   {
     id: "qc-gate",
     title: "Québec elected a PQ minority",
-    when: "5 Oct 2026 · 15–17 Nov",
+    when: "5 Oct 2026 · 8–17 Dec",
     status: "open",
     lastVerified: DESK_VERIFIED,
     href: "https://www.cbc.ca/news/canada/montreal/livestory/quebec-election-2026-results-9.7369473",
     hrefLabel: "CBC election night",
     body: {
       plain:
-        "Québec elected a Parti Québécois minority on 5 October. St-Pierre Plamondon met Fréchette on 13 October; Churchill Falls came up; no decision was announced. He was sworn in with a 23-minister cabinet on 21 October. The National Assembly returned on 17 November. On 13 November Québec’s energy minister said the deal is not set in stone. On 16 November Premier Wakeham said it will not be renegotiated, and the negotiating teams are back at work on the final contracts. On 17 November he said he would be patient while Québec reviews the deal. Québec has not named the clauses it disputes. A meeting with Québec’s premier is being arranged; no date is public. Prime Minister Carney and St-Pierre Plamondon discussed Churchill Falls on 15 November in Phnom Penh. A further meeting is planned for December in Québec City.",
+        "Québec elected a Parti Québécois minority on 5 October. St-Pierre Plamondon met Fréchette on 13 October; Churchill Falls came up; no decision was announced. He was sworn in with a 23-minister cabinet on 21 October. The National Assembly returned on 17 November. On 13 November Québec’s energy minister said the deal is not set in stone. On 16 November Premier Wakeham said it will not be renegotiated. On 17 November he said he would be patient while Québec reviews the deal. On 8 December the two premiers met in Toronto. Québec is auditing the deal. It has not named the clauses it disputes. Prime Minister Carney and St-Pierre Plamondon discussed Churchill Falls on 15 November in Phnom Penh.",
       technical:
-        "CBC, 5 Oct 2026: Parti Québécois projected 59 of 127 seats, a minority government. Canadian Press via L’actualité, 13 Oct 2026: Paul St-Pierre Plamondon met outgoing premier Christine Fréchette for a transition meeting of under an hour; he listed Churchill Falls among the subjects; they made statements and took no questions; no decision on the deal. CBC, 21 Oct 2026 (REPORTED): he was sworn in as premier with a cabinet of 23 ministers. National Assembly of Québec: summoned to meet Tuesday 17 November 2026 at 2 p.m., first sitting of the 44th Legislature. CBC, 16 Nov 2026 (REPORTED): Energy Minister Stéphane Paquet told Montreal radio 98.5FM on 13 November that the deal is not set in stone; Premier Wakeham told the House on 16 November, “The deal will not be renegotiated.” VOCM, 16 Nov 2026, reports the same exchange. CBC, 17 Nov 2026 (REPORTED): Wakeham said he is prepared to be patient while Québec’s new government scrutinizes the deal they inherited, and that the deal will not be renegotiated. CBC: Québec has not clarified what it would like changed. Saltwire/Telegram and Radio-Canada, 17 Nov 2026 (REPORTED): a Wakeham–St-Pierre Plamondon meeting is being arranged; no date. Radio-Canada: one phone call since 5 Oct. La Presse, 15–16 Nov 2026 (REPORTED): Carney and St-Pierre Plamondon met about 45 minutes in Phnom Penh; Churchill Falls was discussed; a further meeting is set for December in Québec City. Whether Churchill Falls was debated or voted in the National Assembly: UNKNOWN. Whether the PQ’s promised due-diligence review changes the Material Terms: UNKNOWN.",
+        "CBC, 5 Oct 2026: Parti Québécois projected 59 of 127 seats, a minority government. Canadian Press via L’actualité, 13 Oct 2026: Paul St-Pierre Plamondon met outgoing premier Christine Fréchette for a transition meeting of under an hour; he listed Churchill Falls among the subjects; they made statements and took no questions; no decision on the deal. CBC, 21 Oct 2026 (REPORTED): he was sworn in as premier with a cabinet of 23 ministers. National Assembly of Québec: summoned to meet Tuesday 17 November 2026 at 2 p.m., first sitting of the 44th Legislature. CBC, 16 Nov 2026 (REPORTED): Energy Minister Stéphane Paquet told Montreal radio 98.5FM on 13 November that the deal is not set in stone; Premier Wakeham told the House on 16 November, “The deal will not be renegotiated.” VOCM, 16 Nov 2026, reports the same exchange. CBC, 17 Nov 2026 (REPORTED): Wakeham said he is prepared to be patient while Québec’s new government scrutinizes the deal they inherited, and that the deal will not be renegotiated. CBC: Québec has not clarified what it would like changed. La Presse, 15–16 Nov 2026 (REPORTED): Carney and St-Pierre Plamondon met about 45 minutes in Phnom Penh; Churchill Falls was discussed. Journal de Québec, 8 Dec 2026 (REPORTED): the two premiers met in Toronto on the margins of the Council of the Federation; St-Pierre Plamondon said he wants to “make the deal work,” described a Finance Ministry audit, and said a visit to Newfoundland and Labrador is likely in January. VOCM, 9 Dec 2026 (REPORTED): he called the agreement a “win-win”; Wakeham declined comment according to Canadian Press. Whether Churchill Falls was debated or voted in the National Assembly: UNKNOWN. Whether the PQ’s promised due-diligence review changes the Material Terms: UNKNOWN.",
     },
     sources: [
       "qcElectionResult",
@@ -128,6 +133,8 @@ export const TRACKER_ITEMS: DeskItem[] = [
       "saltwireSetInStone17Nov",
       "vocmNoRework17Nov",
       "laPresseCarneyPspp15Nov",
+      "jdqPspp8Dec",
+      "vocmQcMeet9Dec",
     ],
   },
   {
@@ -234,16 +241,16 @@ export const TRACKER_ITEMS: DeskItem[] = [
   {
     id: "innu",
     title: "Innu Nation issues still open",
-    when: "4 Nov · 19 Nov 2026",
+    when: "4 Nov · 19 Nov · 26 Nov 2026",
     status: "open",
     lastVerified: DESK_VERIFIED,
     href: "https://vocm.com/2026/11/04/315670/",
     hrefLabel: "VOCM — meeting, 4 Nov",
     body: {
       plain:
-        "Innu Nation urged MHAs not to vote and says the paper cuts its benefits by more than half. On 4 November the Grand Chief confronted the Premier at a St. John’s mining conference and they met the same morning. Further talks are to be in Sheshatshiu. On 19 November the Premier told the House that ministers met the Grand Chief that day. Innu Nation has not said publicly what was discussed. The Sheshatshiu visit has no public date. That is contact, not consent. Partnership remains open. Nothing large on that land proceeds without that work.",
+        "Innu Nation urged MHAs not to vote and says the paper cuts its benefits by more than half. On 4 November the Grand Chief confronted the Premier at a St. John’s mining conference and they met the same morning. Further talks are to be in Sheshatshiu. On 19 November the Premier told the House that ministers met the Grand Chief that day. On 26 November he wrote that the province accepts Innu history in Labrador from time immemorial, and apologised for the 300-year position. That is contact, not consent. Churchill Falls with the Innu Nation remains outstanding. Partnership remains open. Nothing large on that land proceeds without that work.",
       technical:
-        "On 15 September 2026 Innu Nation, Sheshatshiu and Natuashish wrote asserting Churchill River waterway rights (VOCM). On 17 September Innu Nation wrote MHAs urging a no vote, delivered minutes before the vote, citing serious concerns over Gull Island payments; Grand Chief Jodie Ashini said benefits were cut “by over half” versus the 2024 MOU (CBC; Radio-Canada 18 Sep; no figures released). Premier Wakeham said outstanding issues need to be resolved and that he looks forward to sitting down. Partnership remains open — not a ratified Innu Nation partnership, royalty, or GI tariff path. VOCM (21 Sep): Ashini said Premier Wakeham has yet to contact the Innu Nation after the House vote — “it’s always us reaching out to him” — that the Innu are “ready and willing to meet”, and that Grand Chief Ashini of Innu Nation has said Innu were “never invited to the table”. Independent MHA Keith Russell (Lake Melville) cited “ultimate disrespect” to the Innu in explaining his no vote. VOCM, 4 Nov 2026: at the Minerals Resource Review, Delta Hotel, St. John’s, Ashini said Churchill Falls will not go ahead unless the Innu get their meeting, and raised the province’s contention that Innu presence in Labrador dates back 300 years. They met for two to three hours (VOCM: nearly two; CBC: nearly three). He said “I have not spoken about 300 years, nor do I intend to,” that the Innu had requested the meeting on the Monday and the government agreed, and that further talks would be in Sheshatshiu. Ashini said the Innu are not against the project, are not an afterthought, and have not been at the table. NTV, 4 Nov: they met; there is still no resolution. Hansard, 19 Nov 2026 (CONFIRMED as the Premier’s statement only, partially edited): Wakeham told the House that “Today, the Innu Nation, a couple of my ministers had meetings with the Grand Chief.” He did not answer whether Innu support will come before signing. No Innu Nation statement of that meeting was found. The Sheshatshiu visit has no public date. Contact, not consent. The Narwhal, 24 Nov 2026 (REPORTED): Innu Nation’s 2020 suit against Hydro-Québec, quoted as “$4 billion”, is still in court; “A settlement failed in 2025 because too few members voted.” Do not treat those quotes as a new position. DCIA fundamental principles commit the parties to consulting Indigenous communities. Partnership path: unresolved; not a ratified partnership.",
+        "On 15 September 2026 Innu Nation, Sheshatshiu and Natuashish wrote asserting Churchill River waterway rights (VOCM). On 17 September Innu Nation wrote MHAs urging a no vote, delivered minutes before the vote, citing serious concerns over Gull Island payments; Grand Chief Jodie Ashini said benefits were cut “by over half” versus the 2024 MOU (CBC; Radio-Canada 18 Sep; no figures released). Premier Wakeham said outstanding issues need to be resolved and that he looks forward to sitting down. Partnership remains open — not a ratified Innu Nation partnership, royalty, or GI tariff path. VOCM (21 Sep): Ashini said Premier Wakeham has yet to contact the Innu Nation after the House vote — “it’s always us reaching out to him” — that the Innu are “ready and willing to meet”, and that Grand Chief Ashini of Innu Nation has said Innu were “never invited to the table”. Independent MHA Keith Russell (Lake Melville) cited “ultimate disrespect” to the Innu in explaining his no vote. VOCM, 4 Nov 2026: at the Minerals Resource Review, Delta Hotel, St. John’s, Ashini said Churchill Falls will not go ahead unless the Innu get their meeting, and raised the province’s contention that Innu presence in Labrador dates back 300 years. They met for two to three hours (VOCM: nearly two; CBC: nearly three). He said “I have not spoken about 300 years, nor do I intend to,” that the Innu had requested the meeting on the Monday and the government agreed, and that further talks would be in Sheshatshiu. Ashini said the Innu are not against the project, are not an afterthought, and have not been at the table. NTV, 4 Nov: they met; there is still no resolution. Hansard, 19 Nov 2026 (CONFIRMED as the Premier’s statement only, partially edited): Wakeham told the House that “Today, the Innu Nation, a couple of my ministers had meetings with the Grand Chief.” He did not answer whether Innu support will come before signing. No Innu Nation statement of that meeting was found. The Sheshatshiu visit has no public date. CBC, 26 Nov 2026 (REPORTED): a letter from Wakeham to Ashini dated 26 November said the province “accepts the position that the history of the Innu in Labrador goes back to the time of immemorial, prior to the arrival of Europeans,” and “I apologize for the problems which arose from the province’s position.” VOCM, 27 Nov 2026 (REPORTED): Wakeham said several outstanding items remain with the Innu Nation, and Churchill Falls is one of them. Contact, not consent. The Narwhal, 24 Nov 2026 (REPORTED): Innu Nation’s 2020 suit against Hydro-Québec, quoted as “$4 billion”, is still in court; “A settlement failed in 2025 because too few members voted.” Do not treat those quotes as a new position. DCIA fundamental principles commit the parties to consulting Indigenous communities. Partnership path: unresolved; not a ratified partnership.",
     },
     sources: [
       "vocmInnu",
@@ -258,6 +265,8 @@ export const TRACKER_ITEMS: DeskItem[] = [
       "ntvInnuNov4",
       "hansard19Nov",
       "narwhalMastersNov24",
+      "cbcInnuApology26Nov",
+      "vocmInnuApology27Nov",
       "dciaHq",
     ],
   },
