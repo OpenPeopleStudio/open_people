@@ -2,6 +2,10 @@
 
 Run notes per `VERSION` stamp. **Trio:** VERSION + CHANGELOG.md + ACTIONS.
 
+## 0.5.30 — 2026-12-29 — Clearance game after the fake login
+
+After the fake staff recovery, visitors play five short doors and earn visit-scoped decoy secrets. Hints are free and wrong moves do not lock the player out. A duty channel stays open. `/lantern/watch` lets an operator see play and reply. The game fail-softs without `lantern_events`. Parked on `lantern-clearance` until the database plan is ready. Not merged.
+
 ## 0.5.29 — 2026-12-29 — Disguised staff-login honeypot
 
 Hidden `/internal` bait on the public site. Visitors who follow it hit a fake ops login; visits are classified as scrape, probe, or malicious. Passwords are not stored. `/internal` and `/lantern` stay off the sitemap and are `noindex`. Public pages stay crawlable. Parked `/super-admin` 404 from 0.5.28 is kept.

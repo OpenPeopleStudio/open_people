@@ -1,44 +1,35 @@
 import Link from "next/link";
-import { cookies } from "next/headers";
-import { redirect } from "next/navigation";
 import { LanternBeacon } from "@/components/marketing/lantern/LanternBeacon";
-import { DECOY_SESSION_COOKIE, canaryApiKey } from "@/lib/lantern/game";
-import { currentVisitId, recordLanternEvent } from "@/lib/lantern/visit";
+import { vaultOpen } from "@/lib/lantern/clearance";
+import { requireDecoySession } from "@/lib/lantern/session";
+import { recordLanternEvent } from "@/lib/lantern/visit";
 
 export default async function InternalConsolePage() {
-  const jar = await cookies();
-  if (jar.get(DECOY_SESSION_COOKIE)?.value !== "1") redirect("/internal");
-
-  const visitId = await currentVisitId();
+  const { visitId, completed } = await requireDecoySession();
   await recordLanternEvent({ kind: "canary", path: "/internal/console", visitId });
+  const open = vaultOpen(completed);
 
   return (
     <main className="ops-shell ops-shell-wide">
       <LanternBeacon path="/internal/console" />
       <p className="ops-kicker">Open People · Internal systems</p>
       <h1 className="ops-title">Operations console</h1>
-      <p className="ops-lede">Production-admin session. Handle keys as live credentials.</p>
+      <p className="ops-lede">
+        Recovery accepted. Clearance is a short game. Each door pays a secret. The vault opens after
+        the fifth door.
+      </p>
       <nav className="ops-nav">
-        <Link href="/internal/keys">Keys</Link>
-        <Link href="/internal/export">Export</Link>
+        <Link href="/internal/play">Play</Link>
         <Link href="/internal/logs">Logs</Link>
+        {open ? <Link href="/internal/vault">Vault</Link> : <span>Vault locked</span>}
+        {open ? <Link href="/internal/keys">Keys</Link> : <span>Keys locked</span>}
+        {open ? <Link href="/internal/export">Export</Link> : <span>Export locked</span>}
       </nav>
-      <table className="ops-table">
-        <tbody>
-          <tr>
-            <th>Environment</th>
-            <td className="ops-mono">production-admin</td>
-          </tr>
-          <tr>
-            <th>Region</th>
-            <td className="ops-mono">yyt</td>
-          </tr>
-          <tr>
-            <th>Service key</th>
-            <td className="ops-mono">{canaryApiKey(visitId)}</td>
-          </tr>
-        </tbody>
-      </table>
+      <p className="ops-foot">
+        {open
+          ? "Clearance complete. The vault is open."
+          : `${completed} of 5 doors cleared. The duty channel stays open while you play.`}
+      </p>
     </main>
   );
 }

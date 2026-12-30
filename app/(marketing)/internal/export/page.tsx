@@ -1,15 +1,15 @@
 import Link from "next/link";
-import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { LanternBeacon } from "@/components/marketing/lantern/LanternBeacon";
-import { DECOY_SESSION_COOKIE, EXPORT_CANARY, canaryApiKey } from "@/lib/lantern/game";
-import { currentVisitId, recordLanternEvent } from "@/lib/lantern/visit";
+import { vaultOpen } from "@/lib/lantern/clearance";
+import { EXPORT_CANARY, canaryApiKey } from "@/lib/lantern/game";
+import { requireDecoySession } from "@/lib/lantern/session";
+import { recordLanternEvent } from "@/lib/lantern/visit";
 
 export default async function InternalExportPage() {
-  const jar = await cookies();
-  if (jar.get(DECOY_SESSION_COOKIE)?.value !== "1") redirect("/internal");
+  const { visitId, completed } = await requireDecoySession();
+  if (!vaultOpen(completed)) redirect("/internal/play");
 
-  const visitId = await currentVisitId();
   const key = canaryApiKey(visitId);
   await recordLanternEvent({ kind: "export", path: "/internal/export", visitId, detail: key });
 

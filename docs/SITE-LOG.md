@@ -2,6 +2,10 @@
 
 Public-site notes, newest first. Not a changelog of the parked SaaS shell.
 
+## 2026-12-29 — Clearance game after the fake login
+
+The fake staff login stays. After recovery, the visitor plays five short doors and is paid visit-scoped decoy secrets. Hints stay free. A duty channel lets the visit talk, and `/lantern/watch` lets an operator see the play and reply. The game runs without the database. Parked on `lantern-clearance` until the database plan is ready. Not merged.
+
 ## 2026-12-29 — Disguised staff-login honeypot
 
 Hidden `/internal` link on the public shell. Collectors that follow it get a fake staff sign-in. Visits are classified as scrape, probe, or malicious. Passwords are not stored; IPs are hashed. `/internal` and `/lantern` are `noindex` and off the sitemap. Public pages stay crawlable.

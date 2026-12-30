@@ -30,6 +30,7 @@ const PUBLIC_API_PATHS: RegExp[] = [
   /^\/api\/lantern$/,
   /^\/api\/lantern\/export$/,
   /^\/api\/lantern\/probe$/,
+  /^\/api\/lantern\/channel$/,
 ];
 
 function isPublicApiPath(pathname: string) {

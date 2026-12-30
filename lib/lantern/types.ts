@@ -25,6 +25,12 @@ export const LANTERN_EVENT_KINDS = [
   "inject",
   "probe",
   "payload",
+  "talk",
+  "stage",
+  "reward",
+  "hint",
+  "ops",
+  "duty",
 ] as const;
 
 export type LanternEventKind = (typeof LANTERN_EVENT_KINDS)[number];

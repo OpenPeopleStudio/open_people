@@ -26,7 +26,16 @@ export function verdictForKinds(
   const set = new Set(kinds);
   if (set.has("inject") || set.has("cred") || set.has("payload")) return "malicious";
   if (set.has("probe") || set.has("staff") || set.has("export")) return "probe";
-  const played = set.has("door_right") || set.has("door_wrong") || set.has("purpose") || set.has("js");
+  const played =
+    set.has("door_right") ||
+    set.has("door_wrong") ||
+    set.has("purpose") ||
+    set.has("js") ||
+    set.has("stage") ||
+    set.has("reward") ||
+    set.has("talk") ||
+    set.has("hint") ||
+    set.has("duty");
   if (set.has("harvest") || (roomCount >= 3 && !played)) return "scrape";
   if (played || set.has("canary")) return "play";
   return "visit";

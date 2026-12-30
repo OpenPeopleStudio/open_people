@@ -97,7 +97,8 @@ export default function PrivacyPage() {
           <p>
             We log visits that probe for unpublished files or try to sign in to restricted paths.
             The log keeps a visit id, the path, a short note, a hashed network address, and the
-            browser or bot name. We do not store passwords submitted to those paths.
+            browser or bot name. Game moves and channel lines on those paths are kept the same way.
+            We do not store passwords submitted to those paths.
           </p>
 
           <h2>6. Data retention</h2>

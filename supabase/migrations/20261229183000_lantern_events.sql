@@ -21,7 +21,8 @@ create table if not exists public.lantern_events (
   constraint lantern_events_kind_check
     check (kind in (
       'enter', 'room', 'door_right', 'door_wrong', 'canary', 'purpose', 'js',
-      'harvest', 'staff', 'export', 'cred', 'inject', 'probe', 'payload'
+      'harvest', 'staff', 'export', 'cred', 'inject', 'probe', 'payload',
+      'talk', 'stage', 'reward', 'hint', 'ops', 'duty'
     )),
   constraint lantern_events_verdict_check
     check (verdict in ('visit', 'play', 'scrape', 'probe', 'malicious'))

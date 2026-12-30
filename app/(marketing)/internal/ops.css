@@ -112,3 +112,84 @@
   font-family: "IBM Plex Mono", ui-monospace, monospace;
   color: #f4f7fb;
 }
+
+.ops-play,
+.ops-watch {
+  display: grid;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.ops-watch {
+  grid-template-columns: minmax(180px, 240px) 1fr;
+}
+
+.ops-button-quiet {
+  margin-left: 10px;
+  background: transparent;
+  color: #d7dde6;
+  border: 1px solid #2c3540;
+}
+
+.ops-shards,
+.ops-events {
+  margin: 16px 0 0;
+  padding-left: 18px;
+  color: #c5ced8;
+  font-size: 13px;
+}
+
+.ops-rewards {
+  margin-top: 18px;
+}
+
+.ops-channel {
+  display: grid;
+  gap: 8px;
+  max-height: 280px;
+  overflow: auto;
+  margin-top: 12px;
+}
+
+.ops-line {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.ops-line span {
+  display: inline-block;
+  min-width: 88px;
+  color: #8b95a3;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.ops-line-ops,
+.ops-line-duty {
+  color: #f4f7fb;
+}
+
+.ops-visit {
+  display: grid;
+  gap: 4px;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #232a33;
+  background: #0b0d10;
+  color: #d7dde6;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ops-visit.is-on {
+  border-color: #9ec1ff;
+}
+
+@media (max-width: 720px) {
+  .ops-watch {
+    grid-template-columns: 1fr;
+  }
+}
